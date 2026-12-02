@@ -1,7 +1,6 @@
 import { defineStore } from "pinia";
 import { ref } from "vue";
 import { debug, FetchNUI, isDui, isNative } from "@/utils";
-import { demoView } from "@/utils/demo";
 import { applyConfig, type UiConfig } from "@/utils/events";
 import { useShopStore } from "@/stores";
 import { useOwnerStore } from "@/stores/owner";
@@ -77,8 +76,7 @@ export const useAppStore = defineStore("app", () => {
         view.value = next;
         visible.value = true;
 
-        // The website demo keeps its own ?view= (utils/demo.ts)
-        if (!isNative && !demoView) {
+        if (!isNative) {
             const url = new URL(window.location.href);
             url.searchParams.set('view', next);
             window.history.pushState(null, '', url);
@@ -106,13 +104,13 @@ export const useAppStore = defineStore("app", () => {
         ready.value = false;
     };
 
-    // The browser preview and the machine's screen get no setView, so they load right away. The website demo sends one (startDemo)
-    if ((isDui || !isNative) && !demoView) {
+    // The browser preview and the machine's screen get no setView, so they load right away
+    if (isDui || !isNative) {
         visible.value = true;
         load(view.value);
     }
 
-    if (!isDui && !isNative && !demoView) {
+    if (!isDui && !isNative) {
         window.addEventListener('popstate', () => {
             view.value = viewFromUrl();
             load(view.value);
