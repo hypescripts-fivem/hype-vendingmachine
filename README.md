@@ -19,6 +19,12 @@ Hype Vending Machine adds player-owned vending machines to FiveM. Owners buy mac
 
 ---
 
+## Support
+
+This project is free and will stay that way. If it saved you some time and you'd like to say thanks, you can buy me a coffee. Most of what comes in is passed on to stray animals, children fighting cancer and women affected by violence, so even a small coffee goes a long way.
+
+<a href="https://buymeacoffee.com/vezironidev"><img src=".github/assets/bmc-button.svg" alt="Buy me a coffee" height="48"></a>
+
 ## Features
 
 ### For customers
@@ -293,12 +299,6 @@ Config, locale, shared, server, framework and module files are open and can be e
 | Profile photo | <img src="https://r2.fivemanage.com/WMPatUNDYyBm1F6ujPzIp/turtle8782.png" alt="turtle8782" width="64"> |
 | Username | `turtle8782` |
 | Discord server | https://discord.gg/K5CufCxqUU |
-
-## Support
-
-This project is free and will stay that way. If it saved you some time and you'd like to say thanks, you can buy me a coffee. Most of what comes in is passed on to stray animals, children fighting cancer and women affected by violence, so even a small coffee goes a long way.
-
-<a href="https://buymeacoffee.com/vezironidev"><img src=".github/assets/bmc-button.svg" alt="Buy me a coffee" height="48"></a>
 
 ## License
 
